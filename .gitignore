@@ -1,0 +1,5 @@
+# 本机密码，切勿提交
+auto_password.local.bat
+*.local.bat
+.env
+secrets.env

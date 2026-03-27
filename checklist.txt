@@ -1,0 +1,21 @@
+ALAN_Trader 虚拟盘启动前检查清单（逐项打勾）
+
+□ 同花顺客户端已打开
+
+□ 已登录虚拟盘 / 模拟盘（不要用普通实盘窗口）
+
+□ 资金余额（可用）高于下限（默认脚本要求 > 10 万元；虚拟盘约 20 万初始一般可满足。若要放宽可设环境变量 ALAN_MIN_CASH=50000）
+
+□ 当前持仓 ≤ 10 只（超过请先减仓或换小号）
+
+□ 已复制 auto_password.example.bat 为 auto_password.local.bat，并把其中 CHANGE_ME 改成真实密码；THS_EXE 可不填（程序会自动查找 xiadan.exe），只有自动查找失败时再手动设置
+
+□ bat 文件请用记事本保存为「ANSI」或确保 set 行只用英文数字（避免 UTF-8 无 BOM 导致中文被当成命令执行）
+
+□ 若黑窗口里「一打字就消失」：多半是密码输入被隐藏（不显示星号）。输完直接回车即可；若必须看见输入，在 bat 里加一行 set ALAN_VISIBLE_PASSWORD=1
+
+□ 若整个黑窗口「闪一下就没」：已增加 start_realtime.py；请双击 auto_password.local.bat（内部会运行 python start_realtime.py）。若仍闪退，先双击 test_cmd_window.bat 确认黑窗能停留；再双击 run_realtime_keep_open.bat
+
+□ 双击运行修改后的 deploy_virtual.bat（窗口会分步暂停，不要关太快）
+
+□ 若仍闪退：右键 deploy_virtual.bat → 编辑，确认第一行是 @echo off，保存后再试

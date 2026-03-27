@@ -1,0 +1,7 @@
+akshare
+vectorbt
+easytrader
+pywin32
+pandas
+openpyxl
+schedule

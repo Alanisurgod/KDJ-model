@@ -1,0 +1,3 @@
+1. 双击打开 reports\ALAN_Trader_投资报告.html 或 ALAN_Operation_Manual.html（项目根目录也有同名副本）
+2. 使用 Microsoft Edge / Chrome 打开
+3. 按 Ctrl+P → 目标打印机选「另存为 PDF」→ 保存为 ALAN_Trader_投资报告.pdf / ALAN_Operation_Manual.pdf

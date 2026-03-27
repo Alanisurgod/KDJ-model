@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "D:\Academic\ALAN_Trader\realtime\kdj_realtime.py", line 22, in <module>
+    from live.alan_trader import ALANTrader  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Academic\ALAN_Trader\live\alan_trader.py", line 1, in <module>
+    from easytrader import grid
+ImportError: cannot import name 'grid' from 'easytrader' (C:\Users\Administrator\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\easytrader\__init__.py)
+2026-03-28 04:36 | 提示：已用 ALAN_VIRTUAL_OK=1 跳过「虚拟/模拟」关键字检测（请确认当前为虚拟盘）
+2026-03-28 04:36 | ✓ 虚拟盘安全检查通过
+2026-03-28 04:37 | 提示：已用 ALAN_VIRTUAL_OK=1 跳过「虚拟/模拟」关键字检测（请确认当前为虚拟盘）
+2026-03-28 04:37 | ✓ 虚拟盘安全检查通过
+2026-03-28 04:40 | 提示：已用 ALAN_VIRTUAL_OK=1 跳过「虚拟/模拟」关键字检测（请确认当前为虚拟盘）
+2026-03-28 04:40 | ✓ 虚拟盘安全检查通过
+2026-03-28 04:49 | 提示：已用 ALAN_VIRTUAL_OK=1 跳过「虚拟/模拟」关键字检测（请确认当前为虚拟盘）
+2026-03-28 04:49 | ✓ 虚拟盘安全检查通过
+2026-03-28 04:49 | 扫描 500 只 | 买入 600619(100股)、600779(100股) | 卖出 无 | 持仓 0 只 | 盈亏 N/A
+2026-03-28 04:50 | 提示：已用 ALAN_VIRTUAL_OK=1 跳过「虚拟/模拟」关键字检测（请确认当前为虚拟盘）
+2026-03-28 04:50 | ✓ 虚拟盘安全检查通过
+2026-03-28 04:50 | 扫描 500 只 | 买入 600619(100股)、600779(100股) | 卖出 无 | 持仓 0 只 | 盈亏 N/A
+2026-03-28 04:53 | 提示：已用 ALAN_VIRTUAL_OK=1 跳过「虚拟/模拟」关键字检测（请确认当前为虚拟盘）
+2026-03-28 04:53 | ✓ 虚拟盘安全检查通过
